@@ -20,8 +20,14 @@ Explore our presentations, news coverage, interviews, and event highlights below
 
 ### 2026
 
+#### CMS OSPO in the News
+
+- [Linux Foundation State of the OSPOs and Open Source Management](https://www.linuxfoundation.org/research/ospo-2026)
+
 #### External Talks
 
+- Nava Open Source Summit:[Open Source Contributions to Federal AI/SI Governance at CMS.gov](https://github.com/DSACMS/decks/blob/main/navaosssummit2026.pdf)
+- TODOGroup Agentic AI to Empower OSPOs: [September 15 Meeting](https://github.com/todogroup/working-groups/blob/main/wg-agentic-ai/meeting-notes.md#summary-september-15)
 - Open Source Summit Europe 2026: [Open by Default or Intent: Inflection Points for Public Sector Open Source Decisions](https://www.youtube.com/watch?v=bWqWSNeZ1kg)
 - Open Source Summit North America 2026: [From Active To Archive: Shepherding Repositories Through Their Sunset @ Open Source Summit North America 2026](https://www.youtube.com/watch?v=T9DXykNLl3I&list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi)
 - Punch Tape: [Inside the Federal Government's First OSPO](https://youtu.be/ZETBjaiI12M?si=bFgWPDrisDMxgIVc)
@@ -29,9 +35,13 @@ Explore our presentations, news coverage, interviews, and event highlights below
 
 #### Attended
 
-- United Nations Open Source Week 2026
+- United Nations Open Source Week
 - California Department of Technology Open Source Summit
-- GitHub Universe 2026
+- All Things Open
+- Services Fest
+- Innersource Summit
+- GitHub Universe
+- Summit on Open Source Ecosystems @ George Mason University
 
 ### 2025
 
