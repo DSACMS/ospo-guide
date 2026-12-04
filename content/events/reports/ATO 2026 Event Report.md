@@ -1,5 +1,5 @@
-title: **All Things Open 2026**
 ---
+title: All Things Open 2026
 description: Event report about All Things Open 2026
 permalink: /events/reports/ato-2026
 layout: layouts/page
@@ -9,9 +9,11 @@ eleventyNavigation:
   parent: ospo-events-reports
   key: ospo-events-reports-ato-2026
   order: 2
+  title: ATO 2026 Event Report
 sidenav: true
 sticky_sidenav: true
 ---
+
  ## Overview
 Attended the largest open source gathering on the US East Coast, with almost 5,900 registered attendees and over 150 sessions and speakers featured in the program.
 
