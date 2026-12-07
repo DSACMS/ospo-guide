@@ -1,7 +1,7 @@
 ---
 title: All Things Open 2026
 description: Event report about All Things Open 2026
-permalink: /events/reports/ato-2026
+permalink: /events/reports/ato-2026/
 layout: layouts/page
 section: about
 tags: ospo
