@@ -29,6 +29,7 @@ Explore our presentations, news coverage, interviews, and event highlights below
 - Nava Open Source Summit:[Open Source Contributions to Federal AI/SI Governance at CMS.gov](https://github.com/DSACMS/decks/blob/main/navaosssummit2026.pdf)
 - TODOGroup Agentic AI to Empower OSPOs: [September 15 Meeting](https://github.com/todogroup/working-groups/blob/main/wg-agentic-ai/meeting-notes.md#summary-september-15)
 - Open Source Summit Europe 2026: [Open by Default or Intent: Inflection Points for Public Sector Open Source Decisions](https://www.youtube.com/watch?v=bWqWSNeZ1kg)
+- [Owning the Stack: Digital Independence with Open Source Infrastructure](https://fwd50.com/session/1991/owning-the-stack-digital-independence-with-open-source-infrastructure)
 - Open Source Summit North America 2026: [From Active To Archive: Shepherding Repositories Through Their Sunset @ Open Source Summit North America 2026](https://www.youtube.com/watch?v=T9DXykNLl3I&list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi)
 - Punch Tape: [Inside the Federal Government's First OSPO](https://youtu.be/ZETBjaiI12M?si=bFgWPDrisDMxgIVc)
 - GW Open Source Conference: [It Is Time: Succession Planning, Shepherding, and Sunsetting Open Source Projects](https://ospo.gwu.edu/oscon-2026-details)
