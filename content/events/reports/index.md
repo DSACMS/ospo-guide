@@ -15,7 +15,7 @@ sticky_sidenav: true
 subnav:
   - text: California Department of Technology Open Source Summit 2026
     href: '/events/reports/california-dpt-oss-2026/'
-   - text: All Things Open 2026
+  - text: All Things Open 2026
     href: '/events/reports/ato-2026/'  
 ---
 
