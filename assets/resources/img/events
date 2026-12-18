@@ -1,0 +1,15 @@
+---
+title: Event Images 
+description: Images for event reports 
+permalink: /img-for-events/
+layout: layouts/page
+section: resources/img
+tags: ospo
+eleventyNavigation:
+  parent: resources/img
+  key: img-for-events
+  order: 5
+  title: Event Images
+sidenav: true
+sticky_sidenav: true
+---
