@@ -63,7 +63,10 @@ Accessibility Summit
 * [https\://opensource.org/ai-salon](https://opensource.org/ai-salon)  
 * Discussions explored the impact of the Open Source AI Definition and its practical application across sectors, while creating space for participants to share perspectives, test ideas, and identify areas of consensus and disagreement.
 
-## Resources
+## Images 
+{% image_with_class "assets/resources/img/event-img/ato-accessibility-prez.jpg" "" "ATO Accessibility Presentation" %}
+
+{% image_with_class "assets/resources/img/event-img/ato-ai-prez.jpg" "" "ATO AI Presentation" %}## Resources
 
 EU AI Act:
 
