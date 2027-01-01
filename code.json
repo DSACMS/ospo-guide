@@ -25,9 +25,9 @@
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 5882,
+  "laborHours": 5949,
   "reuseFrequency": {
-    "forks": 5,
+    "forks": 6,
     "clones": 0
   },
   "platforms": [
@@ -58,8 +58,8 @@
   "partners": [],
   "date": {
     "created": "2024-04-03T20:47:21Z",
-    "lastModified": "2026-10-06T18:13:10Z",
-    "metadataLastUpdated": "2026-11-01T04:54:32.355Z"
+    "lastModified": "2026-11-06T19:04:00Z",
+    "metadataLastUpdated": "2027-01-01T05:48:00.933Z"
   },
   "tags": [
     "featured",
